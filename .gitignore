@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.openai/
+local/
+/references/
+*.zip
+/website-*.jpg
+/website-*.png
+.DS_Store
+*.log

@@ -1,0 +1,29 @@
+{
+  "recipientName": "Phương Linh",
+  "senderName": "Người bày ra mấy hộp quà",
+  "greeting": "Hế lô Phương Linh, cậu chủ shop hoa Psy.Bloomie đúng k á?",
+  "letter": [
+    "Đúng thì cho tớ gửi chút trò điên điên khùng khùng dịp giáng sinh này nhá.",
+    "Quà to thì Phương Linh chắc chưa nhận đâu, nên cho tớ khoe chút tay nghề trước hehehe. Chúc Phương Linh Giáng sinh vui vẻ nhe :))",
+    "Noel năm nay chắc tớ chưa đủ uy tín để rủ Phương Linh đi chơi rồi. Thôi để tớ chăm chỉ cày thêm uy tín, hôm nào đủ điểm thì xin một kèo đi chơi nhá."
+  ],
+  "closing": "Oke thế nhá!!!!",
+  "photos": [
+    {
+      "src": "photos/photo-1.jpg",
+      "caption": "Ú òa, Noel!"
+    },
+    {
+      "src": "photos/photo-2.jpg",
+      "caption": "Ngại ơ :))"
+    },
+    {
+      "src": "photos/photo-3.jpg",
+      "caption": "Tươi thế!"
+    },
+    {
+      "src": "photos/photo-4.jpg",
+      "caption": "Đẳng's cấp's"
+    }
+  ]
+}

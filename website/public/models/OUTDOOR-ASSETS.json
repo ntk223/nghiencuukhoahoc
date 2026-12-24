@@ -1,0 +1,648 @@
+{
+  "creator": "Kenney",
+  "license": "CC0-1.0",
+  "creatorUrl": "https://kenney.nl/assets/holiday-kit",
+  "mirrorCommit": "3694c6879e487c108f55677be7dd2ca75b07cc3b",
+  "files": [
+    {
+      "path": "tree-snow-a.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/tree-snow-a.glb",
+      "bytes": 34484,
+      "sha256": "582c4c33e9833372afd0e63f55822006b005b4555dd2ae061fa1cef1813574de",
+      "bounds": [
+        {
+          "min": [
+            -0.5950000286102295,
+            0.0,
+            -0.5950000286102295
+          ],
+          "max": [
+            0.5950000286102295,
+            1.9204511642456055,
+            0.5950000286102295
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "tree-snow-a"
+        }
+      ]
+    },
+    {
+      "path": "tree-snow-b.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/tree-snow-b.glb",
+      "bytes": 38296,
+      "sha256": "c667e9c039d31f31eeb6fb207f864bf2b05a19f1de1a5d4ddd19188ee77aab79",
+      "bounds": [
+        {
+          "min": [
+            -0.6247499585151672,
+            0.0,
+            -0.6247499585151672
+          ],
+          "max": [
+            0.6247499585151672,
+            1.9704509973526,
+            0.6247499585151672
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "tree-snow-b"
+        }
+      ]
+    },
+    {
+      "path": "tree-snow-c.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/tree-snow-c.glb",
+      "bytes": 24400,
+      "sha256": "768a3f05d663714435fa0368cb8a61e455c1fb686a67762750972056abd514f6",
+      "bounds": [
+        {
+          "min": [
+            -0.5950000286102295,
+            0.0,
+            -0.5950000286102295
+          ],
+          "max": [
+            0.5950000286102295,
+            1.9204509258270264,
+            0.5950000286102295
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "tree-snow-c"
+        }
+      ]
+    },
+    {
+      "path": "cabin-wall.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-wall.glb",
+      "bytes": 8300,
+      "sha256": "945e2f605209933626e7379c62e7bff1777866646255a09e0e9b96fa98b774ce",
+      "bounds": [
+        {
+          "min": [
+            -0.5,
+            -2.887645770286232e-14,
+            0.3499999940395355
+          ],
+          "max": [
+            0.5,
+            1.0,
+            0.6499999761581421
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "cabin-wall"
+        }
+      ]
+    },
+    {
+      "path": "cabin-window-a.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-window-a.glb",
+      "bytes": 21872,
+      "sha256": "70feaa3b92ecade532f93af5afc695d43be2d51b2399651b2e18b4a050cd4cb4",
+      "bounds": [
+        {
+          "min": [
+            -0.5,
+            -2.887645770286232e-14,
+            0.30000001192092896
+          ],
+          "max": [
+            0.5,
+            1.0,
+            0.8448888659477234
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "cabin-window-a"
+        }
+      ]
+    },
+    {
+      "path": "cabin-doorway.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-doorway.glb",
+      "bytes": 18124,
+      "sha256": "613fe82e80dcc6302fc49aff1bbacfbd2adeba34f091b8fffb00f0d65bf4b13c",
+      "bounds": [
+        {
+          "min": [
+            -0.5,
+            -2.887645770286232e-14,
+            0.29999998211860657
+          ],
+          "max": [
+            0.5,
+            1.0,
+            0.699999988079071
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "cabin-doorway"
+        }
+      ]
+    },
+    {
+      "path": "cabin-door-rotate.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-door-rotate.glb",
+      "bytes": 27264,
+      "sha256": "46937dab90f4e1475627211b5891ac27ffc0bd52e576aecd34ef8a4e57c2258e",
+      "bounds": [
+        {
+          "min": [
+            -0.5,
+            -2.887645770286232e-14,
+            0.29999998211860657
+          ],
+          "max": [
+            0.5,
+            1.0,
+            0.699999988079071
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "children": [
+            1
+          ],
+          "name": "cabin-door-rotate"
+        },
+        {
+          "translation": [
+            -0.25,
+            -2.88764577e-14,
+            0.575
+          ],
+          "name": "door"
+        }
+      ]
+    },
+    {
+      "path": "cabin-roof-snow.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-roof-snow.glb",
+      "bytes": 12436,
+      "sha256": "d36d7a0eb8397b3e6eaad49b115639a3448eb82e8a79cdc7b5b97915152b35d3",
+      "bounds": [
+        {
+          "min": [
+            -0.5,
+            -0.1414213627576828,
+            -0.699999988079071
+          ],
+          "max": [
+            0.8111885190010071,
+            1.3368744850158691,
+            0.699999988079071
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "cabin-roof-snow"
+        }
+      ]
+    },
+    {
+      "path": "cabin-roof-snow-point.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-roof-snow-point.glb",
+      "bytes": 18004,
+      "sha256": "8532387d6061a68e83723f0c0a301c601d0cfc6b0a78d2adaa7e18f9b4ee905d",
+      "bounds": [
+        {
+          "min": [
+            -0.7933059930801392,
+            -0.08944271504878998,
+            -0.699999988079071
+          ],
+          "max": [
+            0.7933059930801392,
+            1.4354101419448853,
+            0.699999988079071
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "cabin-roof-snow-point"
+        }
+      ]
+    },
+    {
+      "path": "cabin-roof-snow-corner.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-roof-snow-corner.glb",
+      "bytes": 20652,
+      "sha256": "f0057024cd44af7a791f84c9c31a5f85c1d0d9b4f55b5fb1deecbc3214b8ae16",
+      "bounds": [
+        {
+          "min": [
+            -0.5249999761581421,
+            -0.1414213627576828,
+            -0.5250000357627869
+          ],
+          "max": [
+            0.8111885190010071,
+            1.4828428030014038,
+            0.8111885786056519
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "cabin-roof-snow-corner"
+        }
+      ]
+    },
+    {
+      "path": "cabin-roof-snow-chimney.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-roof-snow-chimney.glb",
+      "bytes": 18780,
+      "sha256": "e86f6169f36ef852b7b9dac087589b2fede552a822f33fecceae9cf3bb27e3f2",
+      "bounds": [
+        {
+          "min": [
+            -0.5,
+            -0.1414213627576828,
+            -0.699999988079071
+          ],
+          "max": [
+            0.8111885190010071,
+            1.3368744850158691,
+            0.699999988079071
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "cabin-roof-snow-chimney"
+        }
+      ]
+    },
+    {
+      "path": "cabin-roof-top.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-roof-top.glb",
+      "bytes": 2940,
+      "sha256": "221c4290ae68408f9468a0c4bde5e24b0f6dd1342c7732feac7528ae28577092",
+      "bounds": [
+        {
+          "min": [
+            -0.10000000149011612,
+            0.0,
+            -0.5
+          ],
+          "max": [
+            0.10000000149011612,
+            0.20000000298023224,
+            0.5
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "cabin-roof-top"
+        }
+      ]
+    },
+    {
+      "path": "cabin-corner.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-corner.glb",
+      "bytes": 2664,
+      "sha256": "9e85a7701066df753f412da5d052136a89a2fd2b39147abc826588888421546e",
+      "bounds": [
+        {
+          "min": [
+            -0.6499999761581421,
+            -2.526689964297158e-15,
+            0.5
+          ],
+          "max": [
+            -0.5,
+            1.0,
+            0.6499999761581421
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "cabin-corner"
+        }
+      ]
+    },
+    {
+      "path": "bench.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/bench.glb",
+      "bytes": 15956,
+      "sha256": "e37ffcbb074679098d16db68aa50ce34a3ca2f1900a20110da9509d312039554",
+      "bounds": [
+        {
+          "min": [
+            -0.5605226159095764,
+            0.0,
+            -0.31605449318885803
+          ],
+          "max": [
+            0.5605226159095764,
+            0.7305271625518799,
+            0.31605446338653564
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "bench"
+        }
+      ]
+    },
+    {
+      "path": "sled.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/sled.glb",
+      "bytes": 23088,
+      "sha256": "4e33b581b495375c289b36fe60e4d53a3f8e2e7bd957a1b05185f17f101930d4",
+      "bounds": [
+        {
+          "min": [
+            -0.3125000596046448,
+            -3.1094907718972426e-16,
+            -0.5000000596046448
+          ],
+          "max": [
+            0.3125000596046448,
+            0.3753350079059601,
+            0.5000000596046448
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "sled"
+        }
+      ]
+    },
+    {
+      "path": "wreath-decorated.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/wreath-decorated.glb",
+      "bytes": 93416,
+      "sha256": "643709c4bc32d4a14e1aaddbf82b09e3136a8988be4c171be129531b3b167ab3",
+      "bounds": [
+        {
+          "min": [
+            -0.23213675618171692,
+            -0.004272163845598698,
+            -0.1346365213394165
+          ],
+          "max": [
+            0.43925806879997253,
+            0.7581658363342285,
+            0.12461795657873154
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "wreath-decorated"
+        }
+      ]
+    },
+    {
+      "path": "floor-wood-snow.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/floor-wood-snow.glb",
+      "bytes": 10668,
+      "sha256": "b6031010c49ce6fc243b85a23776b9584f665bd346a0af554fec191b8e9b43c6",
+      "bounds": [
+        {
+          "min": [
+            -0.5,
+            0.0,
+            -0.5
+          ],
+          "max": [
+            0.5,
+            0.07500001043081284,
+            0.5
+          ]
+        }
+      ],
+      "nodes": [
+        {
+          "name": "floor-wood-snow"
+        }
+      ]
+    },
+    {
+      "path": "cabin-wall-roof.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-wall-roof.glb",
+      "bytes": 8344,
+      "sha256": "a4207827898e393a80858303bc4f712ac5aa900c135e421b4dab2b5d16145648"
+    },
+    {
+      "path": "cabin-wall-roof-center.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-wall-roof-center.glb",
+      "bytes": 8116,
+      "sha256": "89a6f35780c57da3bad32c0d7f2fc2f32f0e1d3861e1f7b6d7de410c82ae184c"
+    },
+    {
+      "path": "cabin-roof.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-roof.glb",
+      "bytes": 5248,
+      "sha256": "25dd53124dd1805ad9985fc99b22ae331e4890079d6f2c090bdce01f2fe4ef00",
+      "bounds": [
+        {
+          "min": [
+            -0.5,
+            -0.1414213627576828,
+            -0.699999988079071
+          ],
+          "max": [
+            0.782842755317688,
+            1.282842755317688,
+            0.699999988079071
+          ]
+        }
+      ]
+    },
+    {
+      "path": "cabin-roof-chimney.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/cabin-roof-chimney.glb",
+      "bytes": 11068,
+      "sha256": "fdee44be5069104ff9e8bd0b57a35411948b1fbc8a390d6907902c652eaed562",
+      "bounds": [
+        {
+          "min": [
+            -0.5,
+            -0.1414213627576828,
+            -0.699999988079071
+          ],
+          "max": [
+            0.782842755317688,
+            1.282842755317688,
+            0.699999988079071
+          ]
+        }
+      ]
+    },
+    {
+      "path": "rocks-large.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/rocks-large.glb",
+      "bytes": 70008,
+      "sha256": "c00f2dfa322bb7a724f027f4f762e06c12488391c953e0dcd15251ae5e4362c3",
+      "bounds": [
+        {
+          "min": [
+            -1.4873918294906616,
+            0.0,
+            -1.342390537261963
+          ],
+          "max": [
+            1.654057502746582,
+            1.7133413553237915,
+            1.3449829816818237
+          ]
+        }
+      ]
+    },
+    {
+      "path": "rocks-medium.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/rocks-medium.glb",
+      "bytes": 34624,
+      "sha256": "3d41050ca85218bacf4d3e2d4627b1cb90689ab4e6d72480f0812103e635f2ff",
+      "bounds": [
+        {
+          "min": [
+            -0.9428788423538208,
+            0.0,
+            -0.840958833694458
+          ],
+          "max": [
+            1.0399142503738403,
+            0.8785600662231445,
+            0.8792344331741333
+          ]
+        }
+      ]
+    },
+    {
+      "path": "snow-pile.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/snow-pile.glb",
+      "bytes": 13796,
+      "sha256": "37ba917164564051371d63588489bb662444eba0327517546dd125ccd45b1007",
+      "bounds": [
+        {
+          "min": [
+            -0.4966546893119812,
+            0.0,
+            -0.5568361282348633
+          ],
+          "max": [
+            0.4966546893119812,
+            0.20000000298023224,
+            0.5568361282348633
+          ]
+        }
+      ]
+    },
+    {
+      "path": "tree.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/tree.glb",
+      "bytes": 24380,
+      "sha256": "05a6126b54444f9130a41a05fb133d10aaaa51d5c00741e2f8843cb777b00d24",
+      "bounds": [
+        {
+          "min": [
+            -0.5950000286102295,
+            0.0,
+            -0.5950000286102295
+          ],
+          "max": [
+            0.5950000286102295,
+            1.9204509258270264,
+            0.5950000286102295
+          ]
+        }
+      ]
+    },
+    {
+      "path": "train-locomotive.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/train-locomotive.glb",
+      "bytes": 71020,
+      "sha256": "9d3457ce856a07f9793194d00042260fb215f9352889131aa9687fa1905e45c9",
+      "bounds": [
+        {
+          "min": [
+            -0.33475252985954285,
+            -7.354471984752711e-15,
+            -0.13259552419185638
+          ],
+          "max": [
+            0.33475252985954285,
+            0.42826980352401733,
+            0.13259552419185638
+          ]
+        }
+      ]
+    },
+    {
+      "path": "train-wagon.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/train-wagon.glb",
+      "bytes": 91076,
+      "sha256": "585988fc3c6624b58cf01969cd3626234a521f416e4e7910a8409954175b8db1",
+      "bounds": [
+        {
+          "min": [
+            -0.357686311006546,
+            -5.964229056087527e-18,
+            -0.10349346697330475
+          ],
+          "max": [
+            0.357686311006546,
+            0.3129822611808777,
+            0.10349346697330475
+          ]
+        }
+      ]
+    },
+    {
+      "path": "trainset-rail-corner.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/trainset-rail-corner.glb",
+      "bytes": 7852,
+      "sha256": "2f0a8b6ad4fcbbb5c1e90f8a1c2dec55f7f797f6001335c16c824c75830ad2dd",
+      "bounds": [
+        {
+          "min": [
+            -0.2499999850988388,
+            -4.51194631754889e-17,
+            -0.2499999850988388
+          ],
+          "max": [
+            0.0985109955072403,
+            0.01513499952852726,
+            0.0985109955072403
+          ]
+        }
+      ]
+    },
+    {
+      "path": "trainset-rail-bend.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/trainset-rail-bend.glb",
+      "bytes": 12672,
+      "sha256": "778bf160a7254d9296a6975d7c4927ffcb40ef88e6f34aae595e40129b7f9d36"
+    },
+    {
+      "path": "trainset-rail-straight.glb",
+      "url": "https://raw.githubusercontent.com/shorepine/kenney/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d/holiday/trainset-rail-straight.glb",
+      "bytes": 4120,
+      "sha256": "cc5daf3d87121cee2302852e6f51da9e1b48b68b0bd5701f4ef1a17ae8423108"
+    }
+  ]
+}

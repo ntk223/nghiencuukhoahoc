@@ -83,8 +83,6 @@ const status = document.querySelector('.frost-status');
 const skip = document.querySelector('.skip-frost');
 const reopen = document.querySelector('.reopen-card');
 const world = document.querySelector('.world');
-const originalTitle = document.title;
-document.title = 'Đợi xíu…';
 mountIntroCountdown({
   screen: document.querySelector('.countdown-screen'),
   seconds: 5,
@@ -94,7 +92,6 @@ mountIntroCountdown({
     frostScreen.removeAttribute('aria-hidden');
     world.removeAttribute('aria-hidden');
     document.querySelector('.experience-title').textContent = 'Một góc Giáng sinh dành riêng cho bạn';
-    document.title = originalTitle;
   },
 });
 const game = createGiftGame();

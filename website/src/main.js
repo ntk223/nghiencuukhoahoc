@@ -102,6 +102,7 @@ let scene;
 let frost;
 let card;
 let fallbackPhotos;
+let photosPrepared = false;
 let unlocked = false;
 let busy = false;
 let toastTimer;
@@ -219,8 +220,10 @@ async function start() {
   card = createCard({
     content,
     onClose: () => { scene?.dim(false); },
-    onComplete: async () => {
-      const count = await (scene ? scene.revealPhotos(content.photos || []) : fallbackPhotos?.reveal(content.photos || []));
+    onOpen: async () => {
+      if (photosPrepared) return;
+      photosPrepared = true;
+      const count = await (scene ? scene.revealPhotos(content.photos || [], { animate: false }) : fallbackPhotos?.reveal(content.photos || [], { animate: false }));
       if (count) {
         document.querySelector('.intro').textContent = 'Chạm vào ảnh trên cây để xem lại nha!';
         giftAnnouncement.textContent = `Đã treo ${count} ảnh lên cây thông. Chạm vào từng ảnh để xem lớn.`;

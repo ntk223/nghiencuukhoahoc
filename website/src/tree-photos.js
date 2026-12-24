@@ -155,7 +155,7 @@ export function createTreePhotoOrnaments({ container, scene, camera, tree }) {
   return {
     layout,
     isOpen: () => viewer.open,
-    async reveal(photos) {
+    async reveal(photos, { animate = true } = {}) {
       if (revealed || destroyed) return nodes.length;
       revealed = true;
       const loaded = await Promise.allSettled(photos.slice(0, 4).map(async (photo, index) => {
@@ -173,7 +173,7 @@ export function createTreePhotoOrnaments({ container, scene, camera, tree }) {
       const cordMaterial = group ? new THREE.LineBasicMaterial({ color: 0xa87e51, depthTest: false, depthWrite: false, toneMapped: false }) : null;
       for (const result of loaded) {
         if (result.status !== 'fulfilled') continue;
-        const node = { ...result.value, growth: reducedMotion ? 1 : 0.01, worldSize: 1 };
+        const node = { ...result.value, growth: reducedMotion || !animate ? 1 : 0.01, worldSize: 1 };
         const index = nodes.length;
         node.button = document.createElement('button');
         node.button.className = 'tree-photo-target';
@@ -207,7 +207,7 @@ export function createTreePhotoOrnaments({ container, scene, camera, tree }) {
       }
       layer.hidden = false;
       layout();
-      if (!reducedMotion) nodes.forEach((node, index) => {
+      if (!reducedMotion && animate) nodes.forEach((node, index) => {
         gsap.to(node, { growth: 1, duration: 0.65, delay: index * 0.12, ease: 'back.out(1.15)', onUpdate: () => node.frame?.scale.setScalar(node.worldSize * node.growth) });
       });
       return nodes.length;

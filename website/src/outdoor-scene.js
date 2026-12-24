@@ -551,10 +551,10 @@ export async function createChristmasScene({ container, onGiftPositions, onLoadi
   frame = requestAnimationFrame(animate);
   return {
     unlock() { renderer.shadowMap.needsUpdate = true; },
-    revealPhotos(photos) {
+    revealPhotos(photos, options) {
       photosRevealed = true;
       resize();
-      return treePhotos.reveal(photos);
+      return treePhotos.reveal(photos, options);
     },
     dim(value) { sceneDimmed = value; },
     setSnowEnabled(value) {

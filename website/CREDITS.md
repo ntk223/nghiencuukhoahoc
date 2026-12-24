@@ -1,6 +1,6 @@
 # Asset and source credits
 
-- **Four personal photographs**, supplied by the user on 24 December 2026, copied unchanged into `public/photos/photo-1.jpg` through `photo-4.jpg` in attachment order. Displayed in the two photo spreads of the card and, after reading, in small frames on the main tree. The scene creates 192 × 288 preview textures from the supplied images; the full-size viewer uses the original local files.
+- **Four personal photographs**, supplied by the user on 24 December 2026, copied unchanged into `public/photos/photo-1.jpg` through `photo-4.jpg` in attachment order. Displayed in the two photo spreads of the card and prepared in small frames on the main tree as soon as the card opens. The scene creates 192 × 288 preview textures from the supplied images; the full-size viewer uses the original local files.
 
 - **Christmas village instrumental**, generated specifically for this project with the Sound plugin on 24 December 2026. Original 60-second instrumental requested with soft piano, celesta, glockenspiel, strings and light sleigh bells; no named song or artist reference. `public/audio/christmas-village.mp3` is encoded from the generated WAV with brief edge fades to soften repeats. Original WAV and matching continuation are retained locally outside the website distribution.
 

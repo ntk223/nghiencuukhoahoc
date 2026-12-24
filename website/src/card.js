@@ -12,7 +12,7 @@ function photoMarkup(photo, index) {
   </figure>`;
 }
 
-export function createCard({ content, onClose, onComplete = () => {}, refreshIcons }) {
+export function createCard({ content, onClose, onOpen = () => {}, refreshIcons }) {
   const dialog = document.createElement('dialog');
   dialog.className = 'card-dialog';
   dialog.setAttribute('aria-labelledby', 'card-dialog-title');
@@ -77,8 +77,6 @@ export function createCard({ content, onClose, onComplete = () => {}, refreshIco
   let pageFlip;
   let previousFocus;
   let mounted = false;
-  let reachedLastPage = false;
-  let completed = false;
   let autoOpenTimer;
   const previousButton = dialog.querySelector('.book-prev');
   const nextButton = dialog.querySelector('.book-next');
@@ -100,13 +98,12 @@ export function createCard({ content, onClose, onComplete = () => {}, refreshIco
     const total = pageFlip.getPageCount();
     const landscape = pageFlip.getOrientation() === 'landscape';
     const atEnd = current === total - 1;
-    if (atEnd) reachedLastPage = true;
     const book = dialog.querySelector('#christmas-book');
     book.classList.toggle('is-landscape', landscape);
     book.dataset.spread = current === 0 ? 'front' : current === total - 1 ? 'back' : 'open';
     previousButton.disabled = current === 0;
     nextButton.disabled = false;
-    const nextLabel = atEnd ? (completed ? 'Về cây thông' : 'Treo ảnh lên cây thông') : 'Trang tiếp';
+    const nextLabel = atEnd ? 'Về cây thông' : 'Trang tiếp';
     if (nextButton.getAttribute('aria-label') !== nextLabel) {
       nextButton.setAttribute('aria-label', nextLabel);
       nextButton.title = nextLabel;
@@ -159,10 +156,6 @@ export function createCard({ content, onClose, onComplete = () => {}, refreshIco
   dialog.addEventListener('close', () => {
     clearTimeout(autoOpenTimer);
     onClose();
-    if (reachedLastPage && !completed) {
-      completed = true;
-      onComplete();
-    }
     if (previousFocus && !previousFocus.disabled && previousFocus !== document.body) previousFocus.focus();
     else document.querySelector('.reopen-card')?.focus();
   });
@@ -178,6 +171,7 @@ export function createCard({ content, onClose, onComplete = () => {}, refreshIco
       dialog.showModal();
       mountBook();
       dialog.querySelector('.card-close').focus();
+      onOpen();
     },
     close,
   };

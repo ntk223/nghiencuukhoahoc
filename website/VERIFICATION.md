@@ -1,4 +1,5 @@
 # Verification — photos prepared when the card opens
+- Removed countdown and its module, markup, CSS and unused icon. Browser confirms no countdown nodes, initial snow opacity 1 and world hidden; opening enables five gift buttons. Restored Christmas title and sharing metadata with canonical root URL. Tests and Pages build pass. Screenshot: `../website-direct-snow.jpg`.
 
 Verified on 24 December 2026:
 

@@ -8,34 +8,25 @@ import '@fontsource/cormorant-garamond/latin-500.css';
 import '@fontsource/cormorant-garamond/vietnamese-500.css';
 import '@fontsource/cormorant-garamond/latin-400-italic.css';
 import '@fontsource/cormorant-garamond/vietnamese-400-italic.css';
-import { createIcons, Snowflake, RotateCcw, Hand, X, ChevronLeft, ChevronRight, Heart, Gift, Volume2, VolumeX, ArrowRight, TreePine, FileText } from 'lucide';
+import { createIcons, Snowflake, RotateCcw, Hand, X, ChevronLeft, ChevronRight, Heart, Gift, Volume2, VolumeX, ArrowRight, TreePine } from 'lucide';
 import { createChristmasScene } from './outdoor-scene.js';
 import { mountFrost } from './frost.js';
 import { createCard } from './card.js';
 import { createGiftGame, GIFT_IDS } from './game.js';
 import { mountMusic } from './music.js';
 import { createTreePhotoOrnaments } from './tree-photos.js';
-import { mountIntroCountdown } from './intro-countdown.js';
 import './card.css';
 import './scene-theme.css';
 
 const base = import.meta.env.BASE_URL;
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const icons = { Snowflake, RotateCcw, Hand, X, ChevronLeft, ChevronRight, Heart, Gift, Volume2, VolumeX, ArrowRight, TreePine, FileText };
+const icons = { Snowflake, RotateCcw, Hand, X, ChevronLeft, ChevronRight, Heart, Gift, Volume2, VolumeX, ArrowRight, TreePine };
 const refreshIcons = () => createIcons({ icons, attrs: { 'stroke-width': 1.4 } });
 const app = document.querySelector('#app');
 
 app.innerHTML = `
-  <main class="experience is-frozen is-counting" id="experience">
-    <h1 class="sr-only experience-title">Đợi một chút nhé</h1>
-    <section class="countdown-screen" aria-labelledby="countdown-title">
-      <div class="countdown-content">
-        <span class="countdown-file" aria-hidden="true"><i data-lucide="file-text"></i></span>
-        <h2 id="countdown-title">Không có tài liệu gì đâu =))))</h2>
-        <span class="countdown-number" aria-hidden="true">5</span>
-        <span class="countdown-status sr-only" role="status" aria-live="polite">Còn 5 giây.</span>
-      </div>
-    </section>
+  <main class="experience is-frozen" id="experience">
+    <h1 class="sr-only experience-title">Một góc Giáng sinh dành riêng cho bạn</h1>
     <header class="scene-toolbar" inert>
       <span class="scene-label"><i data-lucide="snowflake"></i>Một góc Giáng sinh</span>
       <div class="scene-tools">
@@ -59,7 +50,7 @@ app.innerHTML = `
     <p class="gift-message" role="status" aria-live="polite"></p>
     <p class="gift-announcement sr-only" role="status" aria-live="polite"></p>
 
-    <section class="frost-screen" aria-labelledby="frost-title" aria-hidden="true" inert>
+    <section class="frost-screen" aria-labelledby="frost-title">
       <div class="frost-surface" id="frost-surface"></div>
       <h2 id="frost-title" class="sr-only">Lau tuyết để mở quà Giáng sinh</h2>
       <div class="frost-topline" aria-hidden="true"><i data-lucide="snowflake"></i></div>
@@ -83,17 +74,6 @@ const status = document.querySelector('.frost-status');
 const skip = document.querySelector('.skip-frost');
 const reopen = document.querySelector('.reopen-card');
 const world = document.querySelector('.world');
-mountIntroCountdown({
-  screen: document.querySelector('.countdown-screen'),
-  seconds: 5,
-  onComplete: () => {
-    experience.classList.remove('is-counting');
-    frostScreen.inert = false;
-    frostScreen.removeAttribute('aria-hidden');
-    world.removeAttribute('aria-hidden');
-    document.querySelector('.experience-title').textContent = 'Một góc Giáng sinh dành riêng cho bạn';
-  },
-});
 const game = createGiftGame();
 let scene;
 let frost;
@@ -120,7 +100,7 @@ const music = mountMusic({
 frostScreen.addEventListener('pointerdown', () => { void music.start(); }, { once: true });
 
 function releaseSnow() {
-  if (unlocked || experience.classList.contains('is-counting')) return;
+  if (unlocked) return;
   void music.start();
   unlocked = true;
   skip.disabled = true;
@@ -129,6 +109,7 @@ function releaseSnow() {
   document.querySelector('.scene-toolbar').inert = false;
   giftTargets.inert = false;
   experience.classList.remove('is-frozen');
+  world.removeAttribute('aria-hidden');
   scene?.unlock();
   giftButtons.forEach((button) => { button.disabled = false; });
   const duration = reducedMotion ? 0.15 : 1.1;

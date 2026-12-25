@@ -1,6 +1,6 @@
 # Một góc Giáng sinh
 
-Website tặng quà Noel: màn đếm ngược 5 giây → lau tuyết trên kính → cây thông và 5 hộp quà 3D → tìm đúng hộp → mở thiệp có lời chúc và 4 khung ảnh → treo ảnh lên cây.
+Website tặng quà Noel: lau tuyết trên kính → cây thông và 5 hộp quà 3D → tìm đúng hộp → mở thiệp có lời chúc và 4 khung ảnh → treo ảnh lên cây.
 
 Giao diện hiện tại bám bố cục ảnh Kenney mà người dùng cung cấp: làng Noel nhìn chéo từ trên xuống, nhà mái tuyết nhỏ bên trái và nhà mái xanh lớn bên phải, cây thông và vòng tàu ở sân giữa. Người tuyết, tuần lộc, đèn đường, ghế, xe trượt và các mảng tuyết/đá đặt quanh sân. Chỉ giữ hai cây phụ. Nền xanh xám giúp tách rõ tuyết trắng; thanh điều khiển và lời nhắc nhỏ ở mép màn hình.
 
@@ -61,7 +61,6 @@ Xem `CREDITS.md`. Bộ mã nguồn tham khảo nguyên gốc nằm ở `../refer
 
 - `src/outdoor-scene.js`: khung cảnh, nhà ghép từ model gốc, ánh sáng và tuyết.
 - `src/tree-photos.js`: các khung ảnh treo, vị trí vùng chạm và hộp xem ảnh gốc.
-- `src/intro-countdown.js`: đồng hồ đếm 5 giây trước màn tuyết.
 - `src/scene-theme.css`: giao diện sáng, thanh điều khiển và khung thiệp.
 - `src/card.css`: kiểu giấy và bố cục của StPageFlip.
 - `public/models/OUTDOOR-ASSETS.json`: nguồn, commit và checksum của các model bổ sung.

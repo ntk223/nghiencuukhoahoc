@@ -62,7 +62,7 @@ Nếu bước **Configure GitHub Pages** báo không tìm thấy site, kiểm tr
 
 ## Kiểm tra bản build theo đường dẫn Pages trên máy
 
-Khi chia sẻ, tiêu đề tab và metadata Open Graph/Twitter đều là `nghiên cứu khoa học`, mô tả không nhắc tới nội dung bất ngờ. Nếu ứng dụng chat giữ preview cũ, dùng link phiên bản mới https://ntk223.github.io/nghiencuukhoahoc/?v=2. Nội dung trong tin nhắn đã gửi có thể vẫn giữ bản preview được lưu trước đó.
+Website mở thẳng màn lau tuyết. Tiêu đề tab và preview chia sẻ là `Một góc Giáng sinh dành riêng cho bạn`, kèm mô tả Giáng sinh. Link chính: https://ntk223.github.io/nghiencuukhoahoc/. Ứng dụng chat có thể giữ preview cũ của các tin nhắn đã gửi.
 
 ```sh
 cd website
